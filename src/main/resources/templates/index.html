@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Analyzer</title>
+
+  <style>
+    body {
+        margin: 0;
+        background: #000;
+        font-family: Arial, sans-serif;
+    }
+
+    .box {
+        width: 350px;
+        margin: 120px auto;
+        background: #fff;
+        padding: 25px;
+        border-radius: 6px;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 15px;
+    }
+
+    input[type="file"] {
+        margin: 15px 0;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #000;
+        color: #fff;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+
+  <h2>Resume Analyzer</h2>
+
+  <form action="/upload" method="post" enctype="multipart/form-data">
+
+    <input type="file" name="file" required>
+
+    <button type="submit">Analyze</button>
+
+  </form>
+
+</div>
+
+</body>
+</html>
